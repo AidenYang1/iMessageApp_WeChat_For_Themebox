@@ -1,0 +1,56 @@
+name: 问题反馈
+description: 提交 IMTool 使用中遇到的 Bug 或异常问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: ios_version
+    attributes:
+      label: 系统版本
+      placeholder: 例如：iOS 26.2
+    validations:
+      required: true
+
+  - type: input
+    id: imtool_version
+    attributes:
+      label: IMTool 版本
+      placeholder: 例如：v2.1.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: only_imtool
+    attributes:
+      label: 是否关闭其他插件，在只开启 IMTool 中出现？
+      options:
+        - 是
+        - 否
+    validations:
+      required: true
+
+  - type: input
+    id: wechat_version
+    attributes:
+      label: WeChat 版本
+      placeholder: 例如：8.0.81
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请详细描述异常现象以及触发/复现步骤
+      placeholder: 请描述具体问题...
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图或录屏（可选）
+      description: 可直接将截图或录屏拖拽、粘贴到输入框内
+      placeholder: 拖入或粘贴图片 / 视频...
+    validations:
+      required: false

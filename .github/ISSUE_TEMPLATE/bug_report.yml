@@ -1,4 +1,4 @@
-name: 问题反馈
+name: 问题BUG反馈
 description: 提交 IMTool 使用中遇到的 Bug 或异常问题
 title: "[Bug]: "
 labels: ["bug"]
